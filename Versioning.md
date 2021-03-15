@@ -14,11 +14,12 @@ On top of this, **footnotes** version identifiers can be appended with one of tw
     - e.g., ‘2.5.2d’
     - This should **only** be found on the Git repo.
     - The version number should **always** be one higher than the version number listed in the ‘Stable Tag’ field in `readme.txt`
-    - There is no need to individual number development releases
+    - There are no individually-numbered development releases
 - `p`, indicating a pre-release
     - e.g., ‘2.5.2p’
     - This should **only** be found on the SVN repo. in `trunk/`
     - The version number should **always** be one higher than the version number listed in the ‘Stable Tag’ field in `readme.txt`
+    - There are no individually-numbered pre-releases
 
 So, to summarise:
 
