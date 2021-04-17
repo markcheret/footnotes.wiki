@@ -62,3 +62,7 @@ More information is available in the [Contributing guidelines][contributing].
 
 [git]: https://git-scm.com/
 [contributing]: https://github.com/markcheret/footnotes/blob/main/CONTRIBUTING.md
+
+# Miscellaneous
+
+- [Fixing Git Bash autocompletion](https://stackoverflow.com/questions/12399002/how-to-configure-git-bash-command-line-completion)
